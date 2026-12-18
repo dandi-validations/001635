@@ -1,0 +1,195 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-18 13:12:12,337 [    INFO] Validating 163 files
+2026-12-18 13:12:27,213 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:12:27,507 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:12:27,941 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:12:28,610 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:12:29,020 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:12:29,065 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:12:29,089 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:12:29,238 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:12:30,873 [    INFO] [1/163] sub-M084/sub-M084_ses-20241011T131746_behavior+ophys.nwb: 1 issue
+2026-12-18 13:12:31,086 [    INFO] [2/163] sub-M084/sub-M084_ses-20241104T100332_behavior+ophys.nwb: 1 issue
+2026-12-18 13:12:31,467 [    INFO] [3/163] sub-M084/sub-M084_ses-20241111T105138_behavior+ophys.nwb: 1 issue
+2026-12-18 13:12:32,006 [    INFO] [4/163] sub-M084/sub-M084_ses-20241008T104428_behavior+ophys.nwb: 1 issue
+2026-12-18 13:12:32,419 [    INFO] [5/163] sub-M084/sub-M084_ses-20241028T142813_behavior+ophys.nwb: 1 issue
+2026-12-18 13:12:32,785 [    INFO] [6/163] sub-M084/sub-M084_ses-20241017T100656_behavior+ophys.nwb: 1 issue
+2026-12-18 13:12:32,787 [    INFO] [7/163] sub-M084/sub-M084_ses-20241021T084323_behavior+ophys.nwb: 1 issue
+2026-12-18 13:12:32,809 [    INFO] [8/163] sub-M084/sub-M084_ses-20241007T125600_behavior+ophys.nwb: 1 issue
+2026-12-18 13:12:38,477 [    INFO] [9/163] sub-M055/sub-M055_ses-20240220T093919_behavior+ophys.nwb: 1 issue
+2026-12-18 13:12:39,325 [    INFO] [10/163] sub-M055/sub-M055_ses-20240213T124848_behavior+ophys.nwb: 1 issue
+2026-12-18 13:12:39,513 [    INFO] [11/163] sub-M055/sub-M055_ses-20240227T131148_behavior+ophys.nwb: 1 issue
+2026-12-18 13:12:40,382 [    INFO] [12/163] sub-M055/sub-M055_ses-20240205T094153_behavior+ophys.nwb: 1 issue
+2026-12-18 13:12:40,606 [    INFO] [13/163] sub-M055/sub-M055_ses-20240305T100816_behavior+ophys.nwb: 1 issue
+2026-12-18 13:12:40,702 [    INFO] [14/163] sub-M055/sub-M055_ses-20240209T100318_behavior+ophys.nwb: 1 issue
+2026-12-18 13:12:41,123 [    INFO] [15/163] sub-M055/sub-M055_ses-20240203T105420_behavior+ophys.nwb: 1 issue
+2026-12-18 13:12:41,427 [    INFO] [16/163] sub-M055/sub-M055_ses-20240202T083527_behavior+ophys.nwb: 1 issue
+2026-12-18 13:12:46,078 [    INFO] [17/163] sub-M042/sub-M042_ses-20230228T085432_behavior+ophys.nwb: 1 issue
+2026-12-18 13:12:46,981 [    INFO] [18/163] sub-M042/sub-M042_ses-20230316T150921_behavior+ophys.nwb: 1 issue
+2026-12-18 13:12:47,313 [    INFO] [19/163] sub-M042/sub-M042_ses-20230301T160023_behavior+ophys.nwb: 1 issue
+2026-12-18 13:12:47,873 [    INFO] [20/163] sub-M042/sub-M042_ses-20230301T155902_behavior+ophys.nwb: 1 issue
+2026-12-18 13:12:48,312 [    INFO] [21/163] sub-M052/sub-M052_ses-20230616T081803_behavior+ophys.nwb: 1 issue
+2026-12-18 13:12:49,112 [    INFO] [22/163] sub-M052/sub-M052_ses-20230515T104750_behavior+ophys.nwb: 1 issue
+2026-12-18 13:12:49,374 [    INFO] [23/163] sub-M042/sub-M042_ses-20230316T150907_behavior+ophys.nwb: 1 issue
+2026-12-18 13:12:49,397 [    INFO] [24/163] sub-M042/sub-M042_ses-20230316T150632_behavior+ophys.nwb: 1 issue
+2026-12-18 13:12:54,084 [    INFO] [25/163] sub-M052/sub-M052_ses-20230602T075920_behavior+ophys.nwb: 1 issue
+2026-12-18 13:12:54,547 [    INFO] [26/163] sub-M052/sub-M052_ses-20230526T082927_behavior+ophys.nwb: 1 issue
+2026-12-18 13:12:55,462 [    INFO] [27/163] sub-M052/sub-M052_ses-20230609T084251_behavior+ophys.nwb: 1 issue
+2026-12-18 13:12:55,544 [    INFO] [28/163] sub-M052/sub-M052_ses-20230522T091625_behavior+ophys.nwb: 1 issue
+2026-12-18 13:12:56,045 [    INFO] [29/163] sub-M052/sub-M052_ses-20230513T094405_behavior+ophys.nwb: 1 issue
+2026-12-18 13:12:56,541 [    INFO] [30/163] sub-M068/sub-M068_ses-20240523T093959_behavior+ophys.nwb: 1 issue
+2026-12-18 13:12:57,190 [    INFO] [31/163] sub-M068/sub-M068_ses-20240530T145710_behavior+ophys.nwb: 1 issue
+2026-12-18 13:12:58,246 [    INFO] [32/163] sub-M068/sub-M068_ses-20240617T091039_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:01,531 [    INFO] [33/163] sub-M068/sub-M068_ses-20240624T093820_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:02,328 [    INFO] [34/163] sub-M068/sub-M068_ses-20240606T131518_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:03,583 [    INFO] [35/163] sub-M082/sub-M082_ses-20241017T094326_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:03,672 [    INFO] [36/163] sub-M068/sub-M068_ses-20240524T123655_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:03,770 [    INFO] [37/163] sub-M068/sub-M068_ses-20240610T083028_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:04,905 [    INFO] [38/163] sub-M082/sub-M082_ses-20241104T094325_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:05,004 [    INFO] [39/163] sub-M082/sub-M082_ses-20241111T103020_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:05,959 [    INFO] [40/163] sub-M082/sub-M082_ses-20241011T123354_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:09,114 [    INFO] [41/163] sub-M082/sub-M082_ses-20241012T135759_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:10,039 [    INFO] [42/163] sub-M082/sub-M082_ses-20241021T081516_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:10,961 [    INFO] [43/163] sub-M082/sub-M082_ses-20241028T140800_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:11,352 [    INFO] [44/163] sub-M065/sub-M065_ses-20240515T092439_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:11,645 [    INFO] [45/163] sub-M082/sub-M082_ses-20241009T103258_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:12,842 [    INFO] [46/163] sub-M065/sub-M065_ses-20240624T091412_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:13,224 [    INFO] [47/163] sub-M065/sub-M065_ses-20240518T144959_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:13,604 [    INFO] [48/163] sub-M065/sub-M065_ses-20240523T091523_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:17,487 [    INFO] [49/163] sub-M065/sub-M065_ses-20240610T080239_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:18,137 [    INFO] [50/163] sub-M065/sub-M065_ses-20240603T085411_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:18,776 [    INFO] [51/163] sub-M065/sub-M065_ses-20240617T084352_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:19,317 [    INFO] [52/163] sub-M065/sub-M065_ses-20240530T122825_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:19,583 [    INFO] [53/163] sub-M079/sub-M079_ses-20241111T093954_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:20,720 [    INFO] [54/163] sub-M079/sub-M079_ses-20241015T092247_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:21,023 [    INFO] [55/163] sub-M079/sub-M079_ses-20241028T131136_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:22,001 [    INFO] [56/163] sub-M079/sub-M079_ses-20241020T102858_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:24,571 [    INFO] [57/163] sub-M079/sub-M079_ses-20241104T085737_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:25,719 [    INFO] [58/163] sub-M079/sub-M079_ses-20241009T100836_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:26,460 [    INFO] [59/163] sub-M079/sub-M079_ses-20241024T122743_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:26,895 [    INFO] [60/163] sub-M079/sub-M079_ses-20241118T092529_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:27,026 [    INFO] [61/163] sub-M053/sub-M053_ses-20230616T083741_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:29,825 [    INFO] [62/163] sub-M053/sub-M053_ses-20230602T082206_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:30,500 [    INFO] [63/163] sub-M053/sub-M053_ses-20230609T090401_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:30,680 [    INFO] [64/163] sub-M053/sub-M053_ses-20230529T072653_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:31,814 [    INFO] [65/163] sub-M053/sub-M053_ses-20230623T073030_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:33,272 [    INFO] [66/163] sub-M053/sub-M053_ses-20230509T142044_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:34,295 [    INFO] [67/163] sub-M053/sub-M053_ses-20230515T111523_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:34,867 [    INFO] [68/163] sub-M053/sub-M053_ses-20230511T115930_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:35,546 [    INFO] [69/163] sub-M059/sub-M059_ses-20240315T092714_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:37,375 [    INFO] [70/163] sub-M059/sub-M059_ses-20240301T123842_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:38,572 [    INFO] [71/163] sub-M059/sub-M059_ses-20240229T090753_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:39,817 [    INFO] [72/163] sub-M059/sub-M059_ses-20240311T085258_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:40,223 [    INFO] [73/163] sub-M059/sub-M059_ses-20240329T152254_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:40,668 [    INFO] [74/163] sub-M059/sub-M059_ses-20240322T130245_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:43,307 [    INFO] [75/163] sub-M080/sub-M080_ses-20241104T091844_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:43,346 [    INFO] [76/163] sub-M059/sub-M059_ses-20240405T110823_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:43,539 [    INFO] [77/163] sub-M059/sub-M059_ses-20240304T091828_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:45,204 [    INFO] [78/163] sub-M080/sub-M080_ses-20241016T124834_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:46,991 [    INFO] [79/163] sub-M080/sub-M080_ses-20241028T133900_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:48,212 [    INFO] [80/163] sub-M080/sub-M080_ses-20241020T105258_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:48,492 [    INFO] [81/163] sub-M080/sub-M080_ses-20241111T100723_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:48,861 [    INFO] [82/163] sub-M080/sub-M080_ses-20241118T095310_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:51,330 [    INFO] [83/163] sub-M056/sub-M056_ses-20240202T090150_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:51,617 [    INFO] [84/163] sub-M056/sub-M056_ses-20240205T100630_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:52,072 [    INFO] [85/163] sub-M080/sub-M080_ses-20241024T125737_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:53,212 [    INFO] [86/163] sub-M056/sub-M056_ses-20240203T111744_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:54,357 [    INFO] [87/163] sub-M056/sub-M056_ses-20240305T103224_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:56,249 [    INFO] [88/163] sub-M056/sub-M056_ses-20240227T133844_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:56,898 [    INFO] [89/163] sub-M056/sub-M056_ses-20240209T102926_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:57,330 [    INFO] [90/163] sub-M056/sub-M056_ses-20240220T100254_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:58,539 [    INFO] [91/163] sub-M056/sub-M056_ses-20240213T131353_behavior+ophys.nwb: 1 issue
+2026-12-18 13:13:59,472 [    INFO] [92/163] sub-M060/sub-M060_ses-20240315T095309_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:00,853 [    INFO] [93/163] sub-M060/sub-M060_ses-20240405T113859_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:00,949 [    INFO] [94/163] sub-M060/sub-M060_ses-20240311T091947_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:02,241 [    INFO] [95/163] sub-M060/sub-M060_ses-20240306T125601_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:04,195 [    INFO] [96/163] sub-M060/sub-M060_ses-20240305T112331_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:04,353 [    INFO] [97/163] sub-M060/sub-M060_ses-20240322T132923_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:05,513 [    INFO] [98/163] sub-M060/sub-M060_ses-20240329T154722_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:05,984 [    INFO] [99/163] sub-M060/sub-M060_ses-20240307T125209_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:07,032 [    INFO] [100/163] sub-M076/sub-M076_ses-20241017T081031_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:08,520 [    INFO] [101/163] sub-M076/sub-M076_ses-20241111T091818_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:09,117 [    INFO] [102/163] sub-M076/sub-M076_ses-20241020T100251_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:10,132 [    INFO] [103/163] sub-M076/sub-M076_ses-20241016T121935_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:12,031 [    INFO] [104/163] sub-M076/sub-M076_ses-20241028T124622_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:13,013 [    INFO] [105/163] sub-M076/sub-M076_ses-20241118T090220_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:13,071 [    INFO] [106/163] sub-M076/sub-M076_ses-20241104T083551_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:14,956 [    INFO] [107/163] sub-M076/sub-M076_ses-20241024T120017_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:15,184 [    INFO] [108/163] sub-M061/sub-M061_ses-20240311T094207_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:15,922 [    INFO] [109/163] sub-M061/sub-M061_ses-20240305T114516_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:17,330 [    INFO] [110/163] sub-M061/sub-M061_ses-20240307T131709_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:17,754 [    INFO] [111/163] sub-M061/sub-M061_ses-20240322T135404_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:19,406 [    INFO] [112/163] sub-M061/sub-M061_ses-20240315T101332_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:21,083 [    INFO] [113/163] sub-M061/sub-M061_ses-20240405T120028_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:21,364 [    INFO] [114/163] sub-M061/sub-M061_ses-20240329T160956_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:22,526 [    INFO] [115/163] sub-M061/sub-M061_ses-20240306T131801_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:23,165 [    INFO] [116/163] sub-M045/sub-M045_ses-20230516T084234_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:24,258 [    INFO] [117/163] sub-M045/sub-M045_ses-20230522T083658_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:26,475 [    INFO] [118/163] sub-M045/sub-M045_ses-20230526T080136_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:26,944 [    INFO] [119/163] sub-M045/sub-M045_ses-20230602T073131_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:27,981 [    INFO] [120/163] sub-M045/sub-M045_ses-20230517T090242_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:28,848 [    INFO] [121/163] sub-M045/sub-M045_ses-20230518T063111_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:29,823 [    INFO] [122/163] sub-M045/sub-M045_ses-20230616T075457_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:30,679 [    INFO] [123/163] sub-M064/sub-M064_ses-20240610T073718_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:31,069 [    INFO] [124/163] sub-M045/sub-M045_ses-20230609T081549_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:31,999 [    INFO] [125/163] sub-M064/sub-M064_ses-20240523T085253_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:34,393 [    INFO] [126/163] sub-M064/sub-M064_ses-20240515T090245_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:34,948 [    INFO] [127/163] sub-M064/sub-M064_ses-20240518T142741_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:36,022 [    INFO] [128/163] sub-M064/sub-M064_ses-20240603T080742_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:36,720 [    INFO] [129/163] sub-M064/sub-M064_ses-20240617T082242_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:37,052 [    INFO] [130/163] sub-M064/sub-M064_ses-20240624T085424_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:38,879 [    INFO] [131/163] sub-M058/sub-M058_ses-20240209T122118_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:39,371 [    INFO] [132/163] sub-M064/sub-M064_ses-20240530T115416_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:39,433 [    INFO] [133/163] sub-M058/sub-M058_ses-20240213T133503_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:43,160 [    INFO] [134/163] sub-M058/sub-M058_ses-20240227T140258_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:43,467 [    INFO] [135/163] sub-M058/sub-M058_ses-20240203T114755_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:44,160 [    INFO] [136/163] sub-M058/sub-M058_ses-20240220T102814_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:44,767 [    INFO] [137/163] sub-M058/sub-M058_ses-20240202T092514_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:44,998 [    INFO] [138/163] sub-M058/sub-M058_ses-20240205T103257_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:46,755 [    INFO] [139/163] sub-M058/sub-M058_ses-20240305T105434_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:47,849 [    INFO] [140/163] sub-M054/sub-M054_ses-20240202T080547_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:48,116 [    INFO] [141/163] sub-M054/sub-M054_ses-20240209T093508_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:50,173 [    INFO] [142/163] sub-M054/sub-M054_ses-20240205T091802_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:51,018 [    INFO] [143/163] sub-M054/sub-M054_ses-20240203T102924_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:52,364 [    INFO] [144/163] sub-M054/sub-M054_ses-20240305T094631_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:52,810 [    INFO] [145/163] sub-M054/sub-M054_ses-20240220T091530_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:53,011 [    INFO] [146/163] sub-M054/sub-M054_ses-20240213T122814_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:54,522 [    INFO] [147/163] sub-M054/sub-M054_ses-20240227T124907_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:54,993 [    INFO] [148/163] sub-M072/sub-M072_ses-20241111T085610_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:56,281 [    INFO] [149/163] sub-M072/sub-M072_ses-20241017T073014_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:58,461 [    INFO] [150/163] sub-M072/sub-M072_ses-20241021T073805_behavior+ophys.nwb: 1 issue
+2026-12-18 13:14:59,311 [    INFO] [151/163] sub-M072/sub-M072_ses-20241013T115054_behavior+ophys.nwb: 1 issue
+2026-12-18 13:15:00,008 [    INFO] [152/163] sub-M072/sub-M072_ses-20241028T122442_behavior+ophys.nwb: 1 issue
+2026-12-18 13:15:00,472 [    INFO] [153/163] sub-M072/sub-M072_ses-20241104T081221_behavior+ophys.nwb: 1 issue
+2026-12-18 13:15:00,991 [    INFO] [154/163] sub-M072/sub-M072_ses-20241011T103409_behavior+ophys.nwb: 1 issue
+2026-12-18 13:15:02,738 [    INFO] [155/163] sub-M072/sub-M072_ses-20241012T124634_behavior+ophys.nwb: 1 issue
+2026-12-18 13:15:03,150 [    INFO] [156/163] sub-M063/sub-M063_ses-20240624T080533_behavior+ophys.nwb: 1 issue
+2026-12-18 13:15:03,628 [    INFO] [157/163] sub-M063/sub-M063_ses-20240617T080206_behavior+ophys.nwb: 1 issue
+2026-12-18 13:15:06,752 [    INFO] [158/163] sub-M063/sub-M063_ses-20240522T110348_behavior+ophys.nwb: 1 issue
+2026-12-18 13:15:07,138 [    INFO] [159/163] sub-M063/sub-M063_ses-20240530T112659_behavior+ophys.nwb: 1 issue
+2026-12-18 13:15:07,290 [    INFO] [160/163] sub-M063/sub-M063_ses-20240610T071156_behavior+ophys.nwb: 1 issue
+2026-12-18 13:15:07,982 [    INFO] [161/163] sub-M063/sub-M063_ses-20240603T073647_behavior+ophys.nwb: 1 issue
+2026-12-18 13:15:08,039 [    INFO] [162/163] sub-M063/sub-M063_ses-20240518T121517_behavior+ophys.nwb: 1 issue
+2026-12-18 13:15:10,190 [    INFO] [163/163] sub-M063/sub-M063_ses-20240517T085328_behavior+ophys.nwb: 1 issue
+2026-12-18 13:15:11,606 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 326
+By severity:
+  WARNING: 163
+  INFO: 163
+By validator:
+  dandi: 163
+  nwbinspector: 163
+By standard:
+  DANDI-LAYOUT: 163
+  N/A: 163
+2026-12-18 13:15:11,608 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.18-13.12.09Z-3992.log
+2026-12-18 13:15:12,494 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.18-13.15.12Z-40523.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
